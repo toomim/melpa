@@ -1,0 +1,3 @@
+(braid-mode :fetcher github                                                                                                              
+              :repo "braid-org/braid-emacs"                                                                                                
+              :files ("braid-http.el" "braid-text.el" "braid-mode.el"))
